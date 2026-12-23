@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="neon-rider">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseRig</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>
+          <div class="brand-title">PulseRig</div>
+          <div class="brand-sub">Hardware &amp; Light</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item active" data-tab="overview">
+          <span class="nav-dot"></span>Overview
+        </button>
+        <button class="nav-item" data-tab="motherboard">
+          <span class="nav-dot"></span>Motherboard
+        </button>
+        <button class="nav-item" data-tab="cpu">
+          <span class="nav-dot"></span>CPU
+        </button>
+        <button class="nav-item" data-tab="gpu">
+          <span class="nav-dot"></span>GPU
+        </button>
+        <button class="nav-item" data-tab="ram">
+          <span class="nav-dot"></span>RAM
+        </button>
+        <button class="nav-item" data-tab="fans">
+          <span class="nav-dot"></span>Fans &amp; Curves
+        </button>
+        <button class="nav-item" data-tab="lighting">
+          <span class="nav-dot"></span>Lighting
+        </button>
+        <button class="nav-item" data-tab="storage">
+          <span class="nav-dot"></span>Storage
+        </button>
+        <button class="nav-item" data-tab="settings">
+          <span class="nav-dot"></span>Settings
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-pill" id="status-sensors">Sensors: —</div>
+        <div class="status-pill" id="status-lamparray">ARGB: —</div>
+        <div class="status-pill" id="status-openrgb">OpenRGB: —</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-title-group">
+          <h1 id="page-title">Overview</h1>
+          <span class="topbar-meta" id="page-subtitle">SAPPHIRE PURE B850A • Ryzen 7 9800X3D • RTX 4080</span>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="profile-pills" id="profile-pills"></div>
+          <button class="btn btn-ghost" id="btn-restore-fans" title="Reset all PWM fans to BIOS Auto">Auto Fans</button>
+        </div>
+      </header>
+
+      <main class="content" id="content"></main>
+    </div>
+  </div>
+
+  <script src="mini-monitor-readings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

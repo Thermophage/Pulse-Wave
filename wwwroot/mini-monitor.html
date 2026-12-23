@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PulseRig Mini Monitor</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="mini-monitor.css">
+  <script src="mini-monitor-readings.js" defer></script>
+  <script src="mini-monitor.js" defer></script>
+</head>
+<body class="mini-monitor">
+  <main aria-label="PulseRig readings" class="mini-monitor-grid" id="mini-monitor-grid"></main>
+  <p class="mini-monitor-empty" id="mini-monitor-empty" role="status">Waiting for PulseRig readings…</p>
+  <div class="tile-menu" id="tile-menu" hidden>
+    <button type="button" id="rename-tile">Rename tile…</button>
+  </div>
+  <dialog class="tile-rename-dialog" id="tile-rename-dialog" aria-labelledby="tile-rename-title">
+    <form id="tile-rename-form">
+      <h2 id="tile-rename-title">Rename tile</h2>
+      <label for="tile-label">Display name</label>
+      <input id="tile-label" type="text" maxlength="80" aria-describedby="tile-label-hint">
+      <p id="tile-label-hint">Leave it blank to hide the heading.</p>
+      <div class="tile-rename-actions">
+        <button class="btn btn-ghost" id="reset-tile-label" type="button">Use sensor name</button>
+        <button class="btn btn-ghost" id="cancel-tile-rename" type="button">Cancel</button>
+        <button class="btn" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+  <template id="mini-monitor-tile">
+    <section class="mini-monitor-tile" draggable="true" tabindex="0" aria-keyshortcuts="Alt+ArrowLeft Alt+ArrowRight Alt+ArrowUp Alt+ArrowDown">
+      <h2></h2>
+      <p></p>
+      <svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline></polyline></svg>
+    </section>
+  </template>
+</body>
+</html>
